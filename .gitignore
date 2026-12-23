@@ -1,0 +1,21 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Audit artifacts & wordlists
+ffuf_audit/
+*.csv
+*.html
+ffuf_raw.json
+*.txt
+
+# Secrets & OS
+.env
+.DS_Store
+Thumbs.db
